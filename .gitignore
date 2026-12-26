@@ -1,0 +1,6 @@
+# never publish personal data
+*backup*.json
+*setup*.json
+*.xlsx
+.env
+.DS_Store
